@@ -1,0 +1,17 @@
+{
+  "name": "carmilla-base",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc -p .",
+    "start:api": "node ./out/src/api/encryptionServer.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.12.7"
+  },
+  "bin": {
+    "carmilla": "./out/src/cli/carmilla.js"
+  }
+}
